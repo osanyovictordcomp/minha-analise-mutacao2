@@ -1,0 +1,55 @@
+{
+    "tests_by_mangled_function_name": {
+        "mymath.calculator.x_add": [
+            "tests/test_calculator.py::TestCalculator::test_add_zero",
+            "tests/test_calculator.py::test_add",
+            "tests/test_calculator.py::TestCalculator::test_add",
+            "mymath/calculator.py::mymath.calculator.x_add__mutmut_1",
+            "mymath/calculator.py::mymath.calculator.x_add__mutmut_orig"
+        ],
+        "mymath.calculator.x_div": [
+            "tests/test_calculator.py::TestCalculator::test_div",
+            "tests/test_calculator.py::test_div",
+            "tests/test_calculator.py::test_div_by_zero"
+        ],
+        "mymath.calculator.x_filesum": [
+            "tests/test_calculator.py::test_filesum"
+        ],
+        "mymath.calculator.x_fileconcat": [
+            "tests/test_calculator.py::test_fileconcat"
+        ],
+        "mymath.calculator.x_approx_eq": [
+            "tests/test_calculator.py::test_approx_eq_logic",
+            "tests/test_calculator.py::test_approx_eq_false",
+            "tests/test_calculator.py::test_approx_eq"
+        ],
+        "mymath.calculator.x_eps": [
+            "tests/test_calculator.py::test_approx_eq_logic",
+            "tests/test_calculator.py::test_approx_eq",
+            "tests/test_calculator.py::test_eps_logic"
+        ],
+        "mymath.calculator.x_mult": [
+            "tests/test_calculator.py::test_mult",
+            "tests/test_calculator.py::test_mult_by_zero"
+        ]
+    },
+    "duration_by_test": {
+        "mymath/calculator.py::mymath.calculator.x_add__mutmut_1": 0.00013524899986805394,
+        "mymath/calculator.py::mymath.calculator.x_add__mutmut_orig": 0.00013444200158119202,
+        "tests/test_calculator.py::test_add": 0.0001310640000156127,
+        "tests/test_calculator.py::test_div": 0.0001255630049854517,
+        "tests/test_calculator.py::test_div_by_zero": 0.00014138999540591612,
+        "tests/test_calculator.py::TestCalculator::test_add": 0.00012584400246851146,
+        "tests/test_calculator.py::TestCalculator::test_add_zero": 0.0001298629940720275,
+        "tests/test_calculator.py::TestCalculator::test_div": 0.0001411260018358007,
+        "tests/test_calculator.py::test_filesum": 0.00015795400395290926,
+        "tests/test_calculator.py::test_fileconcat": 0.000141614000312984,
+        "tests/test_calculator.py::test_approx_eq": 0.00015496699779760092,
+        "tests/test_calculator.py::test_mult": 0.00012320800306042656,
+        "tests/test_calculator.py::test_mult_by_zero": 0.00011903200356755406,
+        "tests/test_calculator.py::test_approx_eq_false": 0.00015949599765008315,
+        "tests/test_calculator.py::test_eps_logic": 0.00012333699851296842,
+        "tests/test_calculator.py::test_approx_eq_logic": 0.0001919249989441596
+    },
+    "stats_time": 0.380637
+}
